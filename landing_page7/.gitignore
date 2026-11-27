@@ -1,0 +1,31 @@
+# .NET
+bin/
+obj/
+*.user
+*.suo
+*.cache
+*.dll
+*.exe
+*.pdb
+
+# Node (MCP servers / tooling)
+node_modules/
+npm-debug.log*
+
+# Secrets / env
+.env
+.env.*
+*.pfx
+*.key
+
+# IDE
+.vs/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Plans / local
+.opencode/plans/*.local.md

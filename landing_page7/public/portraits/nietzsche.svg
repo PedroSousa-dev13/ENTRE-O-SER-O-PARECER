@@ -1,0 +1,16 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="720" height="900" viewBox="0 0 720 900">
+  <defs>
+    <radialGradient id="g" cx="35%" cy="25%" r="85%">
+      <stop offset="0%" stop-color="#f87171" stop-opacity="0.3"/>
+      <stop offset="60%" stop-color="#f87171" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="etch" width="10" height="10" patternUnits="userSpaceOnUse">
+      <path d="M0 0H10" stroke="#f87171" stroke-opacity="0.3" stroke-width="1"/>
+    </pattern>
+    <clipPath id="b"><path d="M360 140c-92 0-158 68-158 162 0 58 24 108 58 138-8 42-38 74-88 100-62 32-96 84-106 156l0 204 588 0 0-204c-10-72-44-124-106-156-50-26-80-58-88-100 34-30 58-80 58-138 0-94-66-162-158-162z"/></clipPath>
+  </defs>
+  <rect width="720" height="900" fill="#0d0d14"/>
+  <rect width="720" height="900" fill="url(#g)"/>
+  <path d="M360 140c-92 0-158 68-158 162 0 58 24 108 58 138-8 42-38 74-88 100-62 32-96 84-106 156l0 204 588 0 0-204c-10-72-44-124-106-156-50-26-80-58-88-100 34-30 58-80 58-138 0-94-66-162-158-162z" fill="#232339" stroke="#f87171" stroke-opacity="0.85" stroke-width="4"/>
+  <rect width="720" height="900" fill="url(#etch)" clip-path="url(#b)"/>
+</svg>
