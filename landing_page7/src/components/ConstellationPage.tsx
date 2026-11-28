@@ -609,8 +609,15 @@ export const ConstellationPage: React.FC<ConstellationPageProps> = ({ philosophe
     cv.addEventListener('mousemove', redraw);
     cv.addEventListener('touchmove', redraw, { passive: false });
     draw(performance.now());
+    // Ensure the reveal animation completes and constellations are drawn
+    // even when the pointer is not moving (no pointer events to trigger rAF).
+    const revealRaf = requestAnimationFrame(() => {
+      draw(performance.now());
+      requestAnimationFrame(() => draw(start + 1000));
+    });
 
     return () => {
+      cancelAnimationFrame(revealRaf);
       cancelAnimationFrame(raf);
       window.removeEventListener('resize', resize);
       cv.removeEventListener('mousemove', onMove);
