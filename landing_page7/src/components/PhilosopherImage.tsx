@@ -233,8 +233,8 @@ const PhilosopherPortrait: React.FC<PhilosopherSectionProps> = ({
   const seed = philosopherSeeds[philosopher.name] || philosopher.name.toLowerCase().replace(/\\s+/g, '-');
   const persona = frameFor(philosopher.name, philosopher.color);
   const photo = philosopherPhotos[philosopher.name];
-  const fallbackUrl = `/portraits/${seed}.svg`;
-  const localUrl = photo ? `/filosofos/${photo}` : '';
+  const fallbackUrl = `/ENTRE-O-SER-O-PARECER/portraits/${seed}.svg`;
+  const localUrl = photo ? `/ENTRE-O-SER-O-PARECER/filosofos/${photo}` : '';
   const hasPhoto = Boolean(localUrl);
 
   // isActive calculado localmente para evitar dependência de prop externa

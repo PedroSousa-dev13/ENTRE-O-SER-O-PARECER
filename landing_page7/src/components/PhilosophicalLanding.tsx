@@ -905,7 +905,7 @@ export const PhilosophicalLanding: React.FC = () => {
             onClick={openEinsteinConstellation}
           >
             <Image
-              src="/filosofos/einstein.jpg"
+              src="/ENTRE-O-SER-O-PARECER/filosofos/einstein.jpg"
               alt=""
               width={180}
               height={180}
