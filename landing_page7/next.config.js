@@ -4,6 +4,7 @@ const nextConfig = {
   poweredByHeader: false,
   compress: true,
   output: 'export',
+  basePath: '/ENTRE-O-SER-O-PARECER',
   distDir: process.env.NEXT_DIST_DIR || '.next',
 };
 module.exports = nextConfig;
