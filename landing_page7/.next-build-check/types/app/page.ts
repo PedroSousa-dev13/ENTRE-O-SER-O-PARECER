@@ -1,4 +1,4 @@
-// File: C:\Users\pedri\Desktop\codigo\landing_page7\src\app\page.tsx
+// File: <caminho-do-projeto>/landing_page7\src\app\page.tsx
 import * as entry from '../../../src/app/page.js'
 import type { ResolvingMetadata, ResolvingViewport } from 'next/dist/lib/metadata/types/metadata-interface.js'
 
