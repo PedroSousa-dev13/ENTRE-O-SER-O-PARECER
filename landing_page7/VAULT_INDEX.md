@@ -4,7 +4,7 @@ Este ficheiro é a ponte obrigatória entre o projeto Next.js e o seu vault de d
 
 ## Vault
 
-- **Caminho:** `C:\Users\pedri\Music\Codigo\Filosofia`
+- **Caminho:** `<caminho-do-vault>/Filosofia`
 - **Nota de entrada:** `_Índice do Cofre.md`
 - **Aplicação:** Obsidian (abrir este diretório como vault)
 
@@ -57,5 +57,5 @@ Todas as notas usam `[[Nome da Nota]]` para ligações internas. No Obsidian, ab
 Se criar ou alterar algo no código que afete documentação (novos componentes, novos filósofos, novas cores), **atualize a nota correspondente no vault** para manter os dois lados sincronizados.
 
 ---
-Vault: `C:\Users\pedri\Music\Codigo\Filosofia`  
-Projeto: `C:\Users\pedri\Desktop\codigo\landing_page7`
+Vault: `<caminho-do-vault>/Filosofia`  
+Projeto: `<caminho-do-projeto>/landing_page7`
